@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+     background-color: #e2e5e8;
+}
+#navList{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+
+.container{
+    width: 100vw;
+    height: 100vh;
+    overflow-x: none;
+}
+.navcontainer{
+    background-color: #0093e9;
+}
+#navlogo{
+    font-size: 50px;
+    padding: 15px;
+    color: azure;
+}
+a{
+    text-decoration: none;
+    color: azure;
+}
+.box{
+    font-size: 50px;
+    padding: 15px;
+}
+.recipecontainer{
+    display: flex;
+    justify-content: center;
+}
+.recipe{
+    border: 2px solid black;
+    height: 100vh;
+    width: 40vw;
+    margin: 5px;
+    padding: 10px;
+    box-shadow: 8px 2px 8px rgb(37, 37, 37);
+}
+.gulab{
+    display: flex;
+    justify-content: space-between;
+}
+.leftitem1{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+#jampic{
+    height: 250px;
+    width: 190px;
+    object-fit: cover;
+    background-position: center;
+    border: 1px solid black;
+    border-radius: 25px;
+    /* transition: all 1s linear 1s; */
+}
+.rightitem1:hover{
+    background-color: #000;
+    z-index: 99;
+    border-radius: 25px;
+    opacity: 0.2;
+    
+}
